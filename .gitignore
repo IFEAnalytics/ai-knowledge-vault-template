@@ -1,0 +1,8 @@
+# Obsidian 창 배치 — 기기마다 달라 동기화하지 않는다
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+
+# OS 잡파일
+.DS_Store
+Thumbs.db
