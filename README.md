@@ -27,6 +27,7 @@ GitHub를 써 본 적이 없다면 [docs/처음-시작하기.md](docs/처음-시
 | `docs/예시-노트.md` | 양식을 다 채운 노트 한 편 (2026년 10월 FOMC 결과) — 완성된 모습을 먼저 보고 싶을 때 |
 | `docs/루틴-붙이기.md` | 예약 루틴 등록과 첫 실행 확인 |
 | `00_Inbox/` · `10_Notes/` · `90_Wiki/` | 수집 메모 · 노트 · 주제별 요약 |
+| `LICENSE` | 이 템플릿 문서의 이용 조건(CC BY 4.0) |
 
 ## 폴더가 하는 일
 
@@ -44,4 +45,11 @@ GitHub를 써 본 적이 없다면 [docs/처음-시작하기.md](docs/처음-시
 
 ## 만든 곳
 
-[IFE Analytics](https://www.ifeanalytics.com)가 실제로 운영하는 지식 볼트(조사 문서 130여 편, 산업 뉴스 자동 수집, 거시경제 지표 대시보드 연동)의 구조를 처음 시작하는 분에게 맞게 줄인 것입니다. 공개 산업 리포트: <https://www.ifeanalytics.com/insights/industry/>
+[IFE Analytics](https://www.ifeanalytics.com)가 실제로 운영하는 지식 볼트(조사 문서 220여 편 — 2026년 12월 기준, 산업 뉴스 자동 수집, 거시경제 지표 대시보드 연동)의 구조를 처음 시작하는 분에게 맞게 줄인 것입니다. 공개 산업 리포트: <https://www.ifeanalytics.com/insights/industry/>
+
+## 라이선스
+
+이 템플릿의 문서(규칙 문서, 스킬, 양식, 안내 문서, 예시 노트)는 [크리에이티브 커먼즈 저작자표시 4.0 국제(CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ko)로 배포합니다. 출처만 밝히면 고쳐 쓰고, 회사 안팎에 다시 나눠도 됩니다.
+
+- 출처 표시 예: “IFE Analytics, AI 지식 볼트 템플릿, https://github.com/IFEAnalytics/ai-knowledge-vault-template, CC BY 4.0”
+- 이 템플릿으로 만든 내 저장소에 쌓는 노트는 내 것입니다. 복사된 `LICENSE`는 템플릿에서 온 문서에만 적용되며, 남에게 나눠 주지 않는 내 볼트라면 지워도 됩니다.
